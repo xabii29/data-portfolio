@@ -292,7 +292,7 @@ ORDER BY monitores;
 |New York|2021-01-01|9|36463|
 |New York|2022-01-01|10|27149|
 |Texas|2022-01-01|10|19532|
-|Texas|2021-01-01|11|26298|
+|Texas|2021-01-01|12|93208|
 
 ```sql
 -- 10 Check por duplicados

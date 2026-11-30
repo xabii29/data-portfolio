@@ -18,7 +18,7 @@ FROM `bigquery-public-data.epa_historical_air_quality.co_hourly_summary`
 WHERE state_name = "Texas" and date_local between "2021-01-01" and "2021-12-31");
 ```
 
-La segunda consulta nos permite crear un calendario, en el que se genera un array anual de los dias y horas que deberian existir de registros. En total se generan **365*12=4,380** filas.
+La segunda consulta nos permite crear un calendario, en el que se genera un array anual de los dias y horas que deberian existir de registros. En total se generan **365*24=8,760** filas.
 
 ```sql
 -- 02 Crear tabla calendario
@@ -403,7 +403,7 @@ FROM filtrado
 SELECT *,
 RANK()OVER(order by tiempo_entre_registros desc) as top
 FROM tiempos
-WHERE tiempo_entre_registros between 1 and 24
+WHERE tiempo_entre_registros between 2 and 24
 ORDER BY top asc
 LIMIT 10;
 ```
