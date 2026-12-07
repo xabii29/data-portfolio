@@ -1,8 +1,9 @@
-# Resume
+# Summary
 ## Business case
 ## Data
 ## Methodology
 ## Findings
 ## Recommendations
 ## How to
-## Decisions and leassons learned
+## Decisions and lessons learned
+## Limitations

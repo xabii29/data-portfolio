@@ -267,8 +267,9 @@ FROM `Texas_CO_2021.texas_co_hourly_2021`
 WHERE sample_measurement < 0;
 
 --Primer y ultimo registro por monitor
-SELECT distinct monitor_code, min(date_local) as first_date, max(date_local) as last_date
+SELECT monitor_code, min(date_local) as first_date, max(date_local) as last_date
 FROM `Texas_CO_2021.texas_co_hourly_2021`
+GROUP BY monitor_code
 ;
 
 --Periodos con registros
