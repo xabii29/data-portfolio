@@ -1,8 +1,8 @@
 # Sensor Network Health Assessment — Texas, 2021
 
-## Resume
+## Summary
 
-This project analyzes air quality data collected by different types of environmental sensors to assess the overall health and reliability of a monitoring network.
+This project analyzes CO sensor readings to assess the overall health and reliability of a monitoring network.
 
 ## Business Case
 
@@ -86,7 +86,7 @@ The interactive dashboard is available in:
 
 The dashboard contains two tables used to filter and analyze monitor-level KPIs.
 
-![alt text](/01_Sensor_Network_Health_Monitor/Images/dashboard.png)
+![Power BI dashboard](/01_Sensor_Network_Health_Monitor/Images/dashboard.png)
 
 Users can explore the information by month, year, individual monitor, and county.
 
@@ -135,7 +135,7 @@ Some of the questions the dashboard can answer include:
 - **Which county has the highest number of missing readings in Texas?**  
   Webb County.
 
-![alt text](/01_Sensor_Network_Health_Monitor/Images/excel_example.png)
+![Excel example](/01_Sensor_Network_Health_Monitor/Images/excel_example.png)
 
 ## Findings
 
@@ -193,16 +193,18 @@ Both fall below the annual completeness threshold but do not exceed three months
 
 The sensitivity analysis evaluated how changes in the minimum acceptance threshold affected monitor classification.
 
-To see the category change between thresholds, the sensitivity analysis evaluated the monitors below 85% and below 95%. In that range, the monitors that changed category were:
+Comparing the 85% and 95% thresholds, 6 of 12 monitors change category (listed below), so the classification is sensitive to the threshold choice:
 
-48 029 1069 1 | Approved -> Monitor
-48 113 0069 3 | Approved -> Monitor
-48 141 0037 2 | Approved -> Exclude
-48 141 0044 2 | Approved -> Exclude
-48 141 1021 1 | Approved -> Monitor
-48 201 1035 1 | Approved -> Exclude
+| Monitor code | Cat. 85% | Cat. 95% |
+| --- | --- | --- |
+| 48 029 1069 1 | Approved | Monitored |
+| 48 113 0069 3 | Approved | Monitored |
+| 48 141 0037 2 | Approved | Excluded |
+| 48 141 0044 2 | Approved | Excluded |
+| 48 141 1021 1 | Approved | Monitored |
+| 48 201 1035 1 | Approved | Excluded |
 
-There is only one monitor without months below the threshold:
+There is only one monitor without months below the 95% threshold:
 
 - 48 453 1068 1
 
@@ -217,9 +219,13 @@ The biggest gaps detected were:
 
 Special attention was given to February due to Winter Storm Uri.
 
-A simultaneous decline in daily network completeness can be observed. The hypothesis points to Winter Storm Uri as a possible cause, although the available data does not independently verify this relationship.
+Network completeness dropped from 96% on February 14 to 53% on February 16 and stayed below the 90% threshold until February 23. The hypothesis points to Winter Storm Uri as a possible cause, although the available data does not independently verify this relationship.
 
 ## Recommendations
+
+For 2021 exclude Webb and 1035 from the network health analysis, for other analysis the records must be validated accordingly with the objective of the research.
+
+Monitors 0037 and 0044 may be verified before actual measurements analysis.
 
 A more detailed statistical analysis is recommended if the objective is to evaluate the CO conditions measured by the monitors.
 
@@ -229,7 +235,7 @@ It is also recommended to compare monitor performance across multiple years to i
 
 This recommendation is partially motivated by the presence of monitors reporting different measurement detection limits (MDL), suggesting that some sensors may have different measurement sensitivities.
 
-For 2021 exclude Webb and 1035 from the network health analysis, for other analysis the records must be validated accordingly with the objective of the research.
+![February completeness](/01_Sensor_Network_Health_Monitor/Images/february.png)
 
 ## Limitations
 
