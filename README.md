@@ -10,7 +10,7 @@ I'm currently developing this repo to include little projects related to data an
 
 | N° | Title | Status |
 | --- | --- | --- |
-| 1 | Sensor Network Health Monitor | Finished |
+| 1 | [Sensor Network Health Monitor](https://github.com/xabii29/data-portfolio/01_Sensor_Network_Health_Monitor) | Finished |
 | 2 | Cross-Source Validation: temperature | On development |
 | 3 | Grid Carbon Reporting Pack | Planned |
 | 4 | Hourly Load Quality Monitor | Planned |
